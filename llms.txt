@@ -33,7 +33,7 @@ Nosso compromisso é oferecer um serviço ético e acolhedor, considerando sua h
 ## Páginas Públicas do Site
 
 - [Início](https://www.liragomespsicologia.com.br/): Apresentação institucional, serviços, profissionais, exercício de respiração guiado, localização e dúvidas frequentes.
-- [Psicoterapia para Adultos](https://www.liragomespsicologia.com.br/psicoterapia.html): Detalhamento do atendimento psicoterápico presencial e online, temas abordados, modalidades e reembolso.
-- [Avaliação Neuropsicológica](https://www.liragomespsicologia.com.br/avaliacao-neuropsicologica.html): Investigação cognitiva, emocional e comportamental presencial, etapas do processo e aspectos investigados.
-- [Perfil de Lucas Roberto Pereira Gomes](https://www.liragomespsicologia.com.br/lucas.html): Trajetória profissional, abordagem humanista, atuação clínica e contatos.
-- [Perfil de Thais Lira Silva Gomes](https://www.liragomespsicologia.com.br/thais.html): Trajetória profissional, atuação em neuropsicologia clínica, abordagem terapêutica e contatos.
+- [Psicoterapia para Adultos](https://www.liragomespsicologia.com.br/psicoterapia): Detalhamento do atendimento psicoterápico presencial e online, temas abordados, modalidades e reembolso.
+- [Avaliação Neuropsicológica](https://www.liragomespsicologia.com.br/avaliacao-neuropsicologica): Investigação cognitiva, emocional e comportamental presencial, etapas do processo e aspectos investigados.
+- [Perfil de Lucas Roberto Pereira Gomes](https://www.liragomespsicologia.com.br/lucas): Trajetória profissional, abordagem humanista, atuação clínica e contatos.
+- [Perfil de Thais Lira Silva Gomes](https://www.liragomespsicologia.com.br/thais): Trajetória profissional, atuação em neuropsicologia clínica, abordagem terapêutica e contatos.

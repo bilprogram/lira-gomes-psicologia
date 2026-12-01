@@ -10,12 +10,12 @@
   /* ── 1. Configuração explícita de rotas e contatos (fácil de ajustar quando novas páginas entrarem) ── */
   const CONFIG_LIRA_GOMES = {
     rotas: {
-      inicio: 'index.html#inicio',
-      psicoterapia: 'psicoterapia.html',
-      avaliacaoNeuropsicologica: 'avaliacao-neuropsicologica.html',
-      profissionais: 'index.html#profissionais',
-      lucas: 'lucas.html',
-      thais: 'thais.html',
+      inicio: '/#inicio',
+      psicoterapia: '/psicoterapia',
+      avaliacaoNeuropsicologica: '/avaliacao-neuropsicologica',
+      profissionais: '/#profissionais',
+      lucas: '/lucas',
+      thais: '/thais',
       contato: '#contato'
     },
     contatosWhatsapp: {
